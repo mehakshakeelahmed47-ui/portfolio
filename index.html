@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport"
+	content="width=device-width,initial-scale=1.0">
+	<title>
+		My Portfolio
+	</title>
+<style>
+	body{
+				margin: 0;
+				padding: 0;
+				box-sizing:border-box;
+				font-family:'Poppins',Arial,sans-serif;
+				line-height: 1.6;
+				background-color: #f4f7fa;
+				color: #333;
+			}
+			header{
+				background-color: #1f1f1f;
+				color:white;
+				padding: 20px 0;
+				text-align:center;
+				position: sticky;
+				top: ;
+				z-index: 1000;
+			}
+			header h1{
+				font-size: 28px;
+				letter-spacing: 1px;
+			}
+			nav{margin-top:10px;
+			}
+			nav a{
+				text-decoration: none;
+				color: white;
+				margin: 0 15px;
+				font-size: 18px;
+				transition: color 0.3s ease;
+			}
+			nav a:hover{
+				color: #00bcd4;
+			}
+			.hero{
+				text-align: center;
+				padding: 60px 20px;
+				background:linera-gradient(120deg, #00bcd4,#007c91);
+				color: white;
+			}
+			.hero img{
+				width: 180px;
+				height: 200px;
+				border-radius: 80%;
+				border: 5px solid grey;
+				margin-bottom: 15px;
+			}
+			.hero h1{
+				font-size: 32px;
+				margin-bottom: 10px;
+				color: #000000;
+			}
+			.hero p{
+				font-size: 18px;
+				opacity: 0.9;
+				color:  #000000;
+				text-align: center;
+			}
+			section h2{
+				font-size: 26px;
+				color: #007c91;
+				margin-bottom: 20px;
+				text-align: center;
+			}
+			section p{
+				font-size: 17px;
+				text-align: center;
+			}
+			.project{
+				backgroun-color: white;
+				padding: 20px;
+				margin: 15px 0;
+				border-radius: 8px;
+				box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+				transition: transform 0.3s ease;
+				text-align: center;
+
+			}
+			.project hover{
+				transform: scale(1.02);
+			}
+			.Project h3{
+				display: flex;
+				justify-content: center;
+				color: #000000;
+				margin-bottom: 10px;
+				text-align: center;
+			}
+			form{
+				max-width: 500px;
+				margin: 0 auto;
+			}
+			label{
+				display: block;
+				margin-top: 15px;
+				font-weight: bold;
+				color: #333;
+			}
+			input,textarea{
+				width: 100%;
+				padding: 10px;
+				margin-top: 5px;
+				border: 1px solid #ccc;
+				border-radius: 6px;
+				resize: none;
+			}
+			button{
+				background-color: #00bcd4;
+				color: white;
+				border: none;
+				padding: 12px 20px;
+				border-radius: 6px;
+				margin-top: 15px;
+				cursor: pointer;
+				font-size: 16px;
+				transition: background 0.3s ease;
+			}
+			button:hover{
+				background-color: #0097a7;
+			}
+			footer{
+				background-color: #1f1f1f;
+				color: white;
+				text-align: center;
+				padding: 15px;
+				font-size: 14 px;
+				margin-top: 40px;
+			}
+			@media (max-width: 600px){nav a{
+				display: block;
+				margin: 10px 0;
+			}
+			.hero h1{
+				font-size: 26px;
+			}
+			section h2{
+				font-size: 22px;
+			}
+
+</style>
+	
+</head>
+<body>
+	<header>
+		<h1>My Portfolio</h1>
+		<nav>
+			<a href="#home">Home</a>
+			<a href="#about">About</a>
+						<a href="#projects">Projects</a>
+			<a href="#contact">Contact</a>
+		</nav>
+	</header>
+	<section class="hero"id="home">
+		<img src="images/profile.JFIF" >
+		<p> welcome to my portfolio</p>
+		<h1>Hi!! I am Mehak Shakeel </h1>
+		<P> Software Engineer</P>
+	</section>
+		<section id="about"class= "about">
+			<h2>About Me</h2>
+			<p> Hi! I am Mehak Shakeel, a student who loves learning about web development and technology. I enjoy designing simple and attractive websites using HTML and CSS. My goal is to improve my skills and become a professional web developer in the future.
+			</p>
+		</section>
+		<section id="projects"class="projects">
+			<h2>My Projects</h2>
+			<div class="Project">
+
+
+				
+					<h3> Personal portfolio</h3>
+				
+
+				<p> A simple website of my own showing my skills ,by using html and CSS</p>
+			</div>
+			<div class="Project">
+				<h3> Game development</h3>
+				<p> working in game development projects , using unity ,figma</p>
+			</div>
+		</section>
+		<section id="contact"class="Contact">
+			<h2>Contact Me</h2>
+			<form>
+				<label for="name">Name:</label>
+				<input type="text"id="name" placeholder="Enter your name" required>
+				<label for="e-mail">Email:</label>
+				<input type="e-mail"id="e-mail"placeholder="Enter your e-mail"required>
+				<label for="message">Message:</label>
+				<textarea type="Message"id="Message"placeholder="Write your message..."required>
+				</textarea>
+				<button type="submit">Send Message</button>
+			</form>
+		</section>
+		<footer>
+			<p> &Copy;2025 Mehak Shakeel | All Rights Reserved</p>
+		</footer>
+
+
+</body>
+
+</html>
